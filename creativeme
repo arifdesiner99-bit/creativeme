@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CreativeMe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🌟 Hero Section -->
+  <section class="hero">
+    <h1>Welcome to CreativeMe</h1>
+    <p>I am a student who loves designing and creating things.</p>
+    <div class="animation-circle"></div>
+  </section>
+  <!-- 👤 About Me -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>I am a student passionate about design and creativity. I enjoy learning new things and building cool projects.</p>
+  </section>
+  <!-- 🖼️ Gallery -->
+  <section class="gallery">
+    <h2>My Creations</h2>
+    <div class="gallery-grid">
+      <div class="placeholder">Image 1</div>
+      <div class="placeholder">Image 2</div>
+      <div class="placeholder">Video</div>
+    </div>
+  </section>
+  <!-- 📝 Blog Section -->
+  <section class="blog">
+    <h2>My Thoughts</h2>
+    <article>
+      <h3>First Post</h3>
+      <p>This is my first website! I'm excited to share more creative content in the future.</p>
+    </article>
+  </section>
+  <!-- 📬 Contact -->
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>📱 Phone: 0171713167</p>
+    <p>🔗 <a href=\"https://facebook.com\" target=\"_blank\">Facebook Profile</a></p>
+  </section>
+  <footer>
+    <p>© 2025 CreativeMe | Designed by a Creative Student</p>
+  </footer>
+  <script src=\"script.js\"></script>
+</body>
+</html>
